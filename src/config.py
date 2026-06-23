@@ -1,0 +1,1 @@
+print("Practica en config de Integradora")
