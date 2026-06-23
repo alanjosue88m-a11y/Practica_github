@@ -1,0 +1,1 @@
+Este proyecto es una práctica de Git y GitHub
